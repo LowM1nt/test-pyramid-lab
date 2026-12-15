@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laboratório da Pirâmide de Testes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="pagina">
+  <header class="topo">
+    <span class="selo"><span class="ponto"></span>Projeto pessoal de estudo</span>
+    <h1>Laboratório da Pirâmide de Testes</h1>
+    <p class="sub">Onde cada teste deve morar: unitário, integração ou ponta a ponta. A lógica desta página é a mesma de <code>src/pyramid.js</code>, coberta por 10 testes automatizados.</p>
+  </header>
+
+  <section class="cartao">
+    <span class="rotulo">Escolha um cenário para ver a camada recomendada</span>
+    <div class="cenarios" id="cenarios"></div>
+    <div class="log" id="resultado-cenario" aria-live="polite"></div>
+  </section>
+
+  <section class="cartao">
+    <span class="rotulo">Avalie o equilíbrio da sua suíte</span>
+    <div class="form-grade">
+      <label>Testes unitários<input type="number" id="q-unitarios" min="0" value="70"></label>
+      <label>Testes de integração<input type="number" id="q-integracao" min="0" value="20"></label>
+      <label>Testes de ponta a ponta<input type="number" id="q-e2e" min="0" value="10"></label>
+    </div>
+    <div class="barras" id="barras"></div>
+    <div class="log" id="resultado-suite" aria-live="polite"></div>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
