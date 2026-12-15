@@ -1,0 +1,1 @@
+{"description":"Laboratório interativo da pirâmide de testes, com a lógica separada da interface e coberta por testes.","name":"test-pyramid-lab","private":true,"scripts":{"test":"node --test tests/pyramid.test.js"},"type":"module","version":"1.0.0"}
